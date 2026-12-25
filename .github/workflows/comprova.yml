@@ -1,0 +1,25 @@
+# Cada pull request i cada canvi a main: tots els estils han d'estar bé.
+name: comprova
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  comprova:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: moominot/ingetrazo-render-studio
+          path: .render-studio
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - run: python eines/estils.py comprova
+        env:
+          RENDER_STUDIO: ${{ github.workspace }}/.render-studio
+      - run: python -m unittest discover -s proves

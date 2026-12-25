@@ -1,0 +1,56 @@
+# Un formulari enviat: es comprova i es respon. Quan algú amb permís al repositori hi posa l'etiqueta «acceptat», es publica.
+#
+# El text de la incidència és d'algú de fora: només arriba als programes com a variable, mai dins d'una ordre.
+name: formulari
+on:
+  issues:
+    types: [opened, edited, labeled]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: formulari
+  cancel-in-progress: false
+jobs:
+  estil:
+    if: >-
+      contains(github.event.issue.labels.*.name, 'estil') && github.event.issue.state == 'open' &&
+      (github.event.action != 'labeled' || github.event.label.name == 'acceptat')
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      NUMERO: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/checkout@v7
+        with:
+          repository: moominot/ingetrazo-render-studio
+          path: .render-studio
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Comprova el formulari
+        id: mira
+        env:
+          COS_FORMULARI: ${{ github.event.issue.body }}
+          RENDER_STUDIO: ${{ github.workspace }}/.render-studio
+          RESPOSTA: ${{ runner.temp }}/resposta.md
+        run: python eines/formulari.py
+        continue-on-error: true
+      - name: Respon
+        if: github.event.action != 'labeled' || steps.mira.outcome == 'failure'
+        run: gh issue comment "$NUMERO" --body-file "$RUNNER_TEMP/resposta.md"
+      - name: Publica
+        if: github.event.action == 'labeled' && steps.mira.outcome == 'success'
+        run: |
+          python eines/estils.py galeria
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add estils README.md catalog.json
+          git commit -m "Estil nou del formulari #$NUMERO"
+          git push origin main
+          gh issue close "$NUMERO" --comment "Publicat. Gràcies! · Publicado. ¡Gracias! · Published. Thank you!"

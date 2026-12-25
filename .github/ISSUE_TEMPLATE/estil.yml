@@ -1,0 +1,67 @@
+name: Comparteix un estil · Comparte un estilo · Share a style
+description: Envia un estil de Render Studio · Envía un estilo · Send a Render Studio style
+title: "Estil: "
+labels: [estil]
+body:
+  - type: input
+    id: nom
+    attributes:
+      label: Nom · Nombre · Name
+    validations: {required: true}
+  - type: input
+    id: autor
+    attributes:
+      label: Autor · Autor · Author
+      description: Com vols sortir a la galeria · Cómo quieres aparecer · How you want to be credited
+    validations: {required: true}
+  - type: input
+    id: autor_url
+    attributes:
+      label: Enllaç · Enlace · Link
+      description: El teu web, si en vols posar un · Tu web, opcional · Your website, optional
+      placeholder: https://
+  - type: input
+    id: descripcio
+    attributes:
+      label: Descripció · Descripción · Description
+      description: Una o dues frases · Una o dos frases · One or two sentences
+    validations: {required: true}
+  - type: input
+    id: etiquetes
+    attributes:
+      label: Etiquetes · Etiquetas · Tags
+      description: Separades per comes · Separadas por comas · Separated by commas
+  - type: input
+    id: render_studio
+    attributes:
+      label: Versió · Versión · Version
+      description: La versió de Render Studio amb què l'has fet · La versión de Render Studio · Your Render Studio version
+      value: "0.39.0"
+    validations: {required: true}
+  - type: upload
+    id: fitxer
+    attributes:
+      label: Fitxer · Archivo · File
+      description: "El .rspreset amb l'extensió canviada a .zip · El .rspreset renombrado a .zip · Your .rspreset renamed to .zip"
+    validations: {required: true, accept: ".zip"}
+  - type: upload
+    id: imatge
+    attributes:
+      label: Imatge · Imagen · Image
+      description: Un render fet amb l'estil · Un render hecho con el estilo · A render made with the style
+    validations: {required: true, accept: ".png,.jpg,.jpeg,.webp"}
+  - type: checkboxes
+    id: drets
+    attributes:
+      label: Drets · Derechos · Rights
+      options:
+        - label: >-
+            L'estil i les imatges són meus o les puc compartir, i ho publico tot amb llicència CC0 ·
+            Son míos o puedo compartirlos, y los publico con licencia CC0 ·
+            They are mine or I may share them, and I release them under CC0
+          required: true
+        - label: >-
+            No hi surten noms ni imatges de marques, artistes o personatges protegits, ni dades de cap client ·
+            Sin marcas, artistas, personajes protegidos ni datos de clientes ·
+            No brands, protected artists or characters, nor client data
+          required: true

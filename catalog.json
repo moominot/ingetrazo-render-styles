@@ -1,0 +1,22 @@
+{
+ "format": 1,
+ "styles": [
+  {
+   "id": "bauhaus",
+   "name": "Bauhaus",
+   "author": "moominot",
+   "author_url": "https://github.com/moominot",
+   "description": "Superfícies crues, contorn negre i ombres planes de color blau, sobre paper.",
+   "tags": [
+    "bauhaus",
+    "avantguardes",
+    "contorns"
+   ],
+   "render_studio": "0.39.0",
+   "file": "estils/bauhaus/bauhaus.rspreset",
+   "sha256": "08117686536fbafc34b18ded9346fda03afd6938c79feef8e916750543be725a",
+   "size": 74572,
+   "image": "estils/bauhaus/exemple.webp"
+  }
+ ]
+}
