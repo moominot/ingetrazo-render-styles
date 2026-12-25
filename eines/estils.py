@@ -170,7 +170,8 @@ def catalog() -> dict:
         d, fitxer = fitxa(carpeta), carpeta / f"{carpeta.name}.rspreset"
         base = f"estils/{carpeta.name}/"
         out.append({"id": carpeta.name, "name": d["nom"], "author": d["autor"], "author_url": d.get("autor_url", ""),
-                    "description": d["descripcio"], "tags": d.get("etiquetes", []), "render_studio": d["render_studio"],
+                    "description": d["descripcio"],
+                    "descriptions": {ll: d[f"descripcio_{ll}"] for ll in ("ca", "es", "en") if d.get(f"descripcio_{ll}")}, "tags": d.get("etiquetes", []), "render_studio": d["render_studio"],
                     "file": base + fitxer.name, "sha256": hashlib.sha256(fitxer.read_bytes()).hexdigest(),
                     "size": fitxer.stat().st_size, "image": base + "exemple.webp"})
     return {"format": 1, "styles": out}

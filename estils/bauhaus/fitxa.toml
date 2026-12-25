@@ -2,5 +2,7 @@ nom = "Bauhaus"
 autor = "moominot"
 autor_url = "https://github.com/moominot"
 descripcio = "Superfícies crues, contorn negre i ombres planes de color blau, sobre paper."
+descripcio_es = "Superficies crudas, contorno negro y sombras planas de color azul, sobre papel."
+descripcio_en = "Off-white surfaces, black outlines and flat blue shadows, on paper."
 etiquetes = ["bauhaus", "avantguardes", "contorns"]
 render_studio = "0.39.0"

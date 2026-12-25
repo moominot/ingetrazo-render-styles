@@ -7,6 +7,10 @@
    "author": "moominot",
    "author_url": "https://github.com/moominot",
    "description": "Superfícies crues, contorn negre i ombres planes de color blau, sobre paper.",
+   "descriptions": {
+    "es": "Superficies crudas, contorno negro y sombras planas de color azul, sobre papel.",
+    "en": "Off-white surfaces, black outlines and flat blue shadows, on paper."
+   },
    "tags": [
     "bauhaus",
     "avantguardes",
