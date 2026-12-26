@@ -1,0 +1,8 @@
+nom = "Línia clara"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Els colors del model, més vius, amb contorn negre i cel blau clar, com un còmic europeu."
+descripcio_es = "Los colores del modelo, más vivos, con contorno negro y cielo azul claro, como un cómic europeo."
+descripcio_en = "The model's own colours, made brighter, with black outlines and a pale blue sky, like a European comic."
+etiquetes = ["còmic", "contorns", "colors del model"]
+render_studio = "0.39.0"

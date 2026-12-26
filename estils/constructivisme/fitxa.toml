@@ -1,0 +1,8 @@
+nom = "Constructivisme"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Fons vermell, superfícies crues i ombres negres, com un cartell dels anys vint."
+descripcio_es = "Fondo rojo, superficies crudas y sombras negras, como un cartel de los años veinte."
+descripcio_en = "Red background, off-white surfaces and black shadows, like a 1920s poster."
+etiquetes = ["avantguardes", "cartell", "contorns"]
+render_studio = "0.39.0"

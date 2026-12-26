@@ -1,0 +1,8 @@
+nom = "Manga"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Blanc i negre, amb les ombres fetes de punts."
+descripcio_es = "Blanco y negro, con las sombras hechas de puntos."
+descripcio_en = "Black and white, with shadows made of dots."
+etiquetes = ["còmic", "blanc i negre", "contorns"]
+render_studio = "0.39.0"

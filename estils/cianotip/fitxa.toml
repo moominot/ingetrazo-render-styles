@@ -1,0 +1,8 @@
+nom = "Cianotip"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Línies blanques i ombres ratllades sobre paper blau, com un plànol antic."
+descripcio_es = "Líneas blancas y sombras rayadas sobre papel azul, como un plano antiguo."
+descripcio_en = "White lines and hatched shadows on blue paper, like an old blueprint."
+etiquetes = ["dibuix", "plànol", "contorns"]
+render_studio = "0.39.0"
