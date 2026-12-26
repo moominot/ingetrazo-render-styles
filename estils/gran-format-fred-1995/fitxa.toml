@@ -1,0 +1,11 @@
+nom = "Gran format fred · 1995"
+nom_es = "Gran formato frío · 1995"
+nom_en = "Cool large format · 1995"
+categoria = "fotografia"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Color fred i nítid, amb llum de cel ennuvolat."
+descripcio_es = "Color frío y nítido, con luz de cielo nublado."
+descripcio_en = "Cool, crisp colour under an overcast sky."
+etiquetes = ["arquitectura", "color"]
+render_studio = "0.39.0"

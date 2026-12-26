@@ -1,4 +1,7 @@
 nom = "Línia clara"
+nom_es = "Línea clara"
+nom_en = "Clear line"
+categoria = "dibuix"
 autor = "moominot"
 autor_url = "https://github.com/moominot"
 descripcio = "Els colors del model, més vius, amb contorn negre i cel blau clar, com un còmic europeu."

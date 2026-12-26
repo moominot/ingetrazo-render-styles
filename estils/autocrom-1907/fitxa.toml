@@ -1,0 +1,11 @@
+nom = "Autocrom · 1907"
+nom_es = "Autocromo · 1907"
+nom_en = "Autochrome · 1907"
+categoria = "fotografia"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Color apagat i gra gruixut, com les primeres plaques de color."
+descripcio_es = "Color apagado y grano grueso, como las primeras placas en color."
+descripcio_en = "Muted colour and coarse grain, like the first colour plates."
+etiquetes = ["arquitectura", "color", "gra"]
+render_studio = "0.39.0"

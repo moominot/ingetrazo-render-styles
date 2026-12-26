@@ -20,7 +20,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import estils  # noqa: E402
 
-CAMPS = {"nom": "Nom", "autor": "Autor", "autor_url": "Enllaç", "descripcio": "Descripció", "etiquetes": "Etiquetes",
+CAMPS = {"nom": "Nom", "categoria": "Tipus", "autor": "Autor", "autor_url": "Enllaç", "descripcio": "Descripció", "etiquetes": "Etiquetes",
          "render_studio": "Versió", "fitxer": "Fitxer", "imatge": "Imatge"}
 ADJUNT = re.compile(r"https://github\.com/user-attachments/(?:files|assets)/[A-Za-z0-9._%/-]+")
 AMPLE = 1600
@@ -88,7 +88,8 @@ def prepara(cos: str) -> tuple[str, list[str]]:
         raise Error(f"ja hi ha un estil que es diu «{clau}»: posa-li un altre nom")
     predefinit, imatge = baixa(c.get("fitxer", ""), estils.MAX_FITXER), exemple(baixa(c.get("imatge", ""), 20 * 1024 * 1024))
     etiquetes = [e for e in (linia(t, 30).lower() for t in c.get("etiquetes", "").split(",")) if e][:8]
-    dades = {"nom": nom, "autor": linia(c.get("autor", ""), 60), "autor_url": linia(c.get("autor_url", ""), 200),
+    categoria = "fotografia" if c.get("categoria", "").startswith("Fotografia") else "dibuix"
+    dades = {"nom": nom, "categoria": categoria, "autor": linia(c.get("autor", ""), 60), "autor_url": linia(c.get("autor_url", ""), 200),
              "descripcio": linia(c.get("descripcio", ""), 300), "etiquetes": etiquetes,
              "render_studio": linia(c.get("render_studio", ""), 20)}
     carpeta.mkdir(parents=True)

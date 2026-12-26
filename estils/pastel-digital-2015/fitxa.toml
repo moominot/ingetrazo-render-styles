@@ -1,0 +1,11 @@
+nom = "Pastel digital · 2015"
+nom_es = "Pastel digital · 2015"
+nom_en = "Digital pastel · 2015"
+categoria = "fotografia"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Colors suaus i ombra lleugera sobre un fons rosat."
+descripcio_es = "Colores suaves y sombra ligera sobre un fondo rosado."
+descripcio_en = "Soft colours and a light shadow on a pink background."
+etiquetes = ["producte", "publicitat", "color"]
+render_studio = "0.39.0"

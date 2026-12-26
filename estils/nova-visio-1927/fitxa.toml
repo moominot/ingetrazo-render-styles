@@ -1,0 +1,11 @@
+nom = "Nova visió · 1927"
+nom_es = "Nueva visión · 1927"
+nom_en = "New Vision · 1927"
+categoria = "fotografia"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Blanc i negre amb sol dur i ombres marcades. Prova una vista des de baix."
+descripcio_es = "Blanco y negro con sol duro y sombras marcadas. Prueba una vista desde abajo."
+descripcio_en = "Black and white with hard sun and strong shadows. Try a view from below."
+etiquetes = ["arquitectura", "blanc i negre"]
+render_studio = "0.39.0"

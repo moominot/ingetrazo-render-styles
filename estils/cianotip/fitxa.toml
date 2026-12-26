@@ -1,4 +1,7 @@
 nom = "Cianotip"
+nom_es = "Cianotipo"
+nom_en = "Blueprint"
+categoria = "dibuix"
 autor = "moominot"
 autor_url = "https://github.com/moominot"
 descripcio = "Línies blanques i ombres ratllades sobre paper blau, com un plànol antic."

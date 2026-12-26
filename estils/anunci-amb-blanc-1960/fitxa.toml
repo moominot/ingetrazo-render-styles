@@ -1,0 +1,11 @@
+nom = "Anunci amb blanc · 1960"
+nom_es = "Anuncio con blanco · 1960"
+nom_en = "White-space advert · 1960"
+categoria = "fotografia"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Blanc i negre suau sobre un fons gairebé blanc, amb lloc per al text."
+descripcio_es = "Blanco y negro suave sobre un fondo casi blanco, con sitio para el texto."
+descripcio_en = "Soft black and white on a near-white background, with room for text."
+etiquetes = ["producte", "publicitat", "blanc i negre"]
+render_studio = "0.39.0"

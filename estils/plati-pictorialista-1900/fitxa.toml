@@ -1,0 +1,11 @@
+nom = "Platí pictorialista · 1900"
+nom_es = "Platino pictorialista · 1900"
+nom_en = "Pictorialist platinum · 1900"
+categoria = "fotografia"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Grisos càlids i suaus, amb boira i gra de paper. Millor amb sol de matí."
+descripcio_es = "Grises cálidos y suaves, con niebla y grano de papel. Mejor con sol de mañana."
+descripcio_en = "Soft, warm greys with haze and paper grain. Best with morning sun."
+etiquetes = ["arquitectura", "blanc i negre", "boira"]
+render_studio = "0.39.0"

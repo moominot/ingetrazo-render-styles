@@ -8,6 +8,14 @@ body:
     attributes:
       label: Nom · Nombre · Name
     validations: {required: true}
+  - type: dropdown
+    id: categoria
+    attributes:
+      label: Tipus · Tipo · Type
+      options:
+        - Dibuix i art · Dibujo y arte · Drawing and art
+        - Fotografia · Fotografía · Photography
+    validations: {required: true}
   - type: input
     id: autor
     attributes:

@@ -1,0 +1,11 @@
+nom = "Albúmina · 1855"
+nom_es = "Albúmina · 1855"
+nom_en = "Albumen print · 1855"
+categoria = "fotografia"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Sèpia, cel buit i vores fosques, com les primeres fotografies d'edificis."
+descripcio_es = "Sepia, cielo vacío y bordes oscuros, como las primeras fotografías de edificios."
+descripcio_en = "Sepia, a blank sky and dark edges, like the first photographs of buildings."
+etiquetes = ["arquitectura", "sèpia"]
+render_studio = "0.39.0"

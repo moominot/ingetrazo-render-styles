@@ -1,0 +1,11 @@
+nom = "Clau baixa · 1990"
+nom_es = "Clave baja · 1990"
+nom_en = "Low key · 1990"
+categoria = "fotografia"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Producte que surt d'un fons gairebé negre."
+descripcio_es = "Producto que emerge de un fondo casi negro."
+descripcio_en = "A product emerging from a nearly black background."
+etiquetes = ["producte", "publicitat", "color"]
+render_studio = "0.39.0"

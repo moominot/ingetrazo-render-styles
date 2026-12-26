@@ -1,0 +1,11 @@
+nom = "Nit amb boira · 1932"
+nom_es = "Noche con niebla · 1932"
+nom_en = "Foggy night · 1932"
+categoria = "fotografia"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Nit en blanc i negre, amb boira i els llums encesos que brillen. El model ha de tenir llums encesos."
+descripcio_es = "Noche en blanco y negro, con niebla y luces encendidas que brillan. El modelo debe tener luces encendidas."
+descripcio_en = "Night in black and white, with fog and glowing lamps. The model needs lamps that are on."
+etiquetes = ["arquitectura", "blanc i negre", "nit"]
+render_studio = "0.39.0"

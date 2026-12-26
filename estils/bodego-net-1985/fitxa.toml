@@ -1,0 +1,11 @@
+nom = "Bodegó net · 1985"
+nom_es = "Bodegón limpio · 1985"
+nom_en = "Clean still life · 1985"
+categoria = "fotografia"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Producte sobre blanc pur, amb una ombra suau."
+descripcio_es = "Producto sobre blanco puro, con una sombra suave."
+descripcio_en = "A product on pure white, with a light shadow."
+etiquetes = ["producte", "publicitat", "color"]
+render_studio = "0.39.0"

@@ -1,0 +1,11 @@
+nom = "Nova objectivitat · 1928"
+nom_es = "Nueva objetividad · 1928"
+nom_en = "New Objectivity · 1928"
+categoria = "fotografia"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Objectes en blanc i negre, amb llum dura sobre un fons gris."
+descripcio_es = "Objetos en blanco y negro, con luz dura sobre un fondo gris."
+descripcio_en = "Objects in black and white, hard light on a grey background."
+etiquetes = ["producte", "blanc i negre"]
+render_studio = "0.39.0"

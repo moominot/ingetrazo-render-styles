@@ -1,0 +1,11 @@
+nom = "Tipologia industrial · 1965"
+nom_es = "Tipología industrial · 1965"
+nom_en = "Industrial typology · 1965"
+categoria = "fotografia"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Blanc i negre neutre, amb llum de dia ennuvolat i el cel llis. Prova una vista frontal."
+descripcio_es = "Blanco y negro neutro, con luz de día nublado y el cielo liso. Prueba una vista frontal."
+descripcio_en = "Neutral black and white, overcast light and a plain sky. Try a frontal view."
+etiquetes = ["arquitectura", "blanc i negre"]
+render_studio = "0.39.0"

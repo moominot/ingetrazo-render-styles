@@ -1,0 +1,11 @@
+nom = "Instantània · 1975"
+nom_es = "Instantánea · 1975"
+nom_en = "Instant photo · 1975"
+categoria = "fotografia"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Colors descolorits cap al verd, vores fosques i una mica de resplendor."
+descripcio_es = "Colores desvaídos hacia el verde, bordes oscuros y algo de resplandor."
+descripcio_en = "Faded, greenish colours, dark edges and a slight glow."
+etiquetes = ["arquitectura", "color"]
+render_studio = "0.39.0"

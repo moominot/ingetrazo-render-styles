@@ -29,6 +29,7 @@ MAX_OBERT = 60 * 1024 * 1024
 MAX_IMATGE = 3 * 1024 * 1024
 IMATGES = (".png", ".jpg", ".jpeg", ".webp", ".hdr", ".exr")
 OBLIGATORIS = ("nom", "autor", "descripcio", "render_studio")
+CATEGORIES = {"dibuix": "Dibuix i art · Dibujo y arte · Drawing and art", "fotografia": "Fotografia · Fotografía · Photography"}
 INICI, FINAL = "<!-- galeria: inici -->", "<!-- galeria: final -->"
 CAMI = re.compile(r"^(?:[A-Za-z]:[\\/]|[\\/]|~|file:)|\\|(?:^|/)\.\.(?:/|$)")
 
@@ -145,6 +146,8 @@ def comprova(carpeta: Path) -> list[str]:
     except (tomllib.TOMLDecodeError, UnicodeError):
         return ["fitxa.toml no es pot llegir"]
     errors += [f"a la fitxa hi falta «{c}»" for c in OBLIGATORIS if not str(dades.get(c) or "").strip()]
+    if dades.get("categoria") not in CATEGORIES:
+        errors.append("a la fitxa, «categoria» ha de ser " + " o ".join(CATEGORIES))
     if dades.get("autor_url") and not str(dades["autor_url"]).startswith("https://"):
         errors.append("l'adreça de l'autor ha de començar per https://")
     exemple = carpeta / "exemple.webp"
@@ -169,7 +172,8 @@ def catalog() -> dict:
     for carpeta in tots():
         d, fitxer = fitxa(carpeta), carpeta / f"{carpeta.name}.rspreset"
         base = f"estils/{carpeta.name}/"
-        out.append({"id": carpeta.name, "name": d["nom"], "author": d["autor"], "author_url": d.get("autor_url", ""),
+        out.append({"id": carpeta.name, "name": d["nom"],
+                    "names": {ll: d[f"nom_{ll}"] for ll in ("ca", "es", "en") if d.get(f"nom_{ll}")}, "category": d["categoria"], "author": d["autor"], "author_url": d.get("autor_url", ""),
                     "description": d["descripcio"],
                     "descriptions": {ll: d[f"descripcio_{ll}"] for ll in ("ca", "es", "en") if d.get(f"descripcio_{ll}")}, "tags": d.get("etiquetes", []), "render_studio": d["render_studio"],
                     "file": base + fitxer.name, "sha256": hashlib.sha256(fitxer.read_bytes()).hexdigest(),
@@ -190,13 +194,16 @@ def _cella(e: dict) -> str:
 def galeria() -> None:
     dades = catalog()
     (ROOT / "catalog.json").write_text(json.dumps(dades, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
-    celles = [_cella(e) for e in dades["styles"]]
-    files = ["<tr>\n" + "\n".join(celles[i:i + 2]) + "\n</tr>" for i in range(0, len(celles), 2)]
+    grups = ""
+    for clau, titol in CATEGORIES.items():
+        celles = [_cella(e) for e in dades["styles"] if e["category"] == clau]
+        files = "\n".join("<tr>\n" + "\n".join(celles[i:i + 2]) + "\n</tr>" for i in range(0, len(celles), 2))
+        grups += f"\n## {titol}\n\n<table>\n{files}\n</table>\n" if celles else ""
     readme = ROOT / "README.md"
     text = readme.read_text(encoding="utf-8")
     abans, resta = text.split(INICI)
     despres = resta.split(FINAL)[1]
-    readme.write_text(f"{abans}{INICI}\n<table>\n" + "\n".join(files) + f"\n</table>\n{FINAL}{despres}", encoding="utf-8", newline="\n")
+    readme.write_text(f"{abans}{INICI}\n{grups}\n{FINAL}{despres}", encoding="utf-8", newline="\n")
 
 
 def main(args: list[str]) -> int:

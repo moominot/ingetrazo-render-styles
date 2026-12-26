@@ -1,4 +1,5 @@
 nom = "Manga"
+categoria = "dibuix"
 autor = "moominot"
 autor_url = "https://github.com/moominot"
 descripcio = "Blanc i negre, amb les ombres fetes de punts."

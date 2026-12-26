@@ -1,0 +1,11 @@
+nom = "Placa de color · 1975"
+nom_es = "Placa en color · 1975"
+nom_en = "Colour plate · 1975"
+categoria = "fotografia"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Color natural i equilibrat, amb detall a les llums i a les ombres. Millor amb el sol baix de la tarda."
+descripcio_es = "Color natural y equilibrado, con detalle en luces y sombras. Mejor con el sol bajo de la tarde."
+descripcio_en = "Natural, balanced colour with detail in lights and shadows. Best with a low afternoon sun."
+etiquetes = ["arquitectura", "color"]
+render_studio = "0.39.0"

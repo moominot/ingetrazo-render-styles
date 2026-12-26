@@ -1,0 +1,11 @@
+nom = "Color d'estudi · 1936"
+nom_es = "Color de estudio · 1936"
+nom_en = "Studio colour · 1936"
+categoria = "fotografia"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Colors intensos i ombra dura sobre un fons verd blavós."
+descripcio_es = "Colores intensos y sombra dura sobre un fondo verde azulado."
+descripcio_en = "Rich colours and a hard shadow on a teal background."
+etiquetes = ["producte", "color"]
+render_studio = "0.39.0"

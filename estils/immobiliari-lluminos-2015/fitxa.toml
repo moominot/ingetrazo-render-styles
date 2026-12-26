@@ -1,0 +1,11 @@
+nom = "Immobiliari lluminós · 2015"
+nom_es = "Inmobiliario luminoso · 2015"
+nom_en = "Bright real estate · 2015"
+categoria = "fotografia"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Clar i alegre, amb cel blau, núvols i ombres suaus."
+descripcio_es = "Claro y alegre, con cielo azul, nubes y sombras suaves."
+descripcio_en = "Bright and cheerful, with blue sky, clouds and soft shadows."
+etiquetes = ["arquitectura", "publicitat", "color"]
+render_studio = "0.39.0"

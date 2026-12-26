@@ -1,0 +1,11 @@
+nom = "Color pàl·lid · 1980"
+nom_es = "Color pálido · 1980"
+nom_en = "Pale colour · 1980"
+categoria = "fotografia"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Colors clars i poc contrast, com una còpia en paper."
+descripcio_es = "Colores claros y poco contraste, como una copia en papel."
+descripcio_en = "Light colours and low contrast, like a paper print."
+etiquetes = ["arquitectura", "color"]
+render_studio = "0.39.0"

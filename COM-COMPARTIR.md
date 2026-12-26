@@ -16,7 +16,7 @@ Una comprovació automàtica et respondrà a la mateixa pàgina. Si alguna cosa 
 - No hi posis marques, artistes o personatges protegits, ni noms o models de clients.
 - El fitxer ha de pesar menys de 10 MB.
 
-**Amb Git:** afegeix una carpeta `estils/<nom>/` com la del [Bauhaus](estils/bauhaus) i envia una *pull request*. La comprovació és `python eines/estils.py comprova`. A la fitxa pots afegir la descripció en altres llengües: `descripcio_ca`, `descripcio_es` i `descripcio_en`.
+**Amb Git:** afegeix una carpeta `estils/<nom>/` com la del [Bauhaus](estils/bauhaus) i envia una *pull request*. La comprovació és `python eines/estils.py comprova`. A la fitxa `categoria` és `dibuix` o `fotografia`, i pots afegir el nom i la descripció en altres llengües: `nom_es`, `descripcio_en`…
 
 ## Español
 

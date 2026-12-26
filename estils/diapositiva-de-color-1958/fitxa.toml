@@ -1,0 +1,11 @@
+nom = "Diapositiva de color · 1958"
+nom_es = "Diapositiva en color · 1958"
+nom_en = "Colour slide · 1958"
+categoria = "fotografia"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Cel blau profund i colors saturats, com una diapositiva."
+descripcio_es = "Cielo azul profundo y colores saturados, como una diapositiva."
+descripcio_en = "Deep blue sky and saturated colours, like a slide."
+etiquetes = ["arquitectura", "publicitat", "color"]
+render_studio = "0.39.0"

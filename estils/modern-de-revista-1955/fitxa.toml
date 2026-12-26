@@ -1,0 +1,11 @@
+nom = "Modern de revista · 1955"
+nom_es = "Moderno de revista · 1955"
+nom_en = "Magazine modern · 1955"
+categoria = "fotografia"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Blanc i negre amb el cel gairebé negre i l'edifici molt clar."
+descripcio_es = "Blanco y negro con el cielo casi negro y el edificio muy claro."
+descripcio_en = "Black and white, with a nearly black sky and a bright building."
+etiquetes = ["arquitectura", "blanc i negre"]
+render_studio = "0.39.0"

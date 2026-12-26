@@ -1,4 +1,7 @@
 nom = "Constructivisme"
+nom_es = "Constructivismo"
+nom_en = "Constructivism"
+categoria = "dibuix"
 autor = "moominot"
 autor_url = "https://github.com/moominot"
 descripcio = "Fons vermell, superfícies crues i ombres negres, com un cartell dels anys vint."

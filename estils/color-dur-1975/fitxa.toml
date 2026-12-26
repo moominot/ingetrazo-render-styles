@@ -1,0 +1,11 @@
+nom = "Color dur · 1975"
+nom_es = "Color duro · 1975"
+nom_en = "Hard colour · 1975"
+categoria = "fotografia"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Colors plans i molt saturats, amb ombra negra sobre un fons turquesa."
+descripcio_es = "Colores planos y muy saturados, con sombra negra sobre un fondo turquesa."
+descripcio_en = "Flat, very saturated colours with a black shadow on turquoise."
+etiquetes = ["producte", "publicitat", "color"]
+render_studio = "0.39.0"

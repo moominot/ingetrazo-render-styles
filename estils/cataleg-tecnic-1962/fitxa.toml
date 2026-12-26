@@ -1,0 +1,11 @@
+nom = "Catàleg tècnic · 1962"
+nom_es = "Catálogo técnico · 1962"
+nom_en = "Technical catalogue · 1962"
+categoria = "fotografia"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Llum uniforme, sense ombres i sobre un fons clar neutre."
+descripcio_es = "Luz uniforme, sin sombras y sobre un fondo claro neutro."
+descripcio_en = "Even light with no shadows, on a pale neutral background."
+etiquetes = ["producte", "color"]
+render_studio = "0.39.0"
