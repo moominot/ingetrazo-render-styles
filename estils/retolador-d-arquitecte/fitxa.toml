@@ -1,0 +1,11 @@
+nom = "Retolador d'arquitecte"
+nom_es = "Rotulador de arquitecto"
+nom_en = "Architect's marker"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Els colors del model, suaus, amb traç de retolador sobre blanc."
+descripcio_es = "Los colores del modelo, suaves, con trazo de rotulador sobre blanco."
+descripcio_en = "The model's own colours, softened, with marker strokes on white."
+etiquetes = ["dibuix", "colors del model"]
+render_studio = "0.39.0"

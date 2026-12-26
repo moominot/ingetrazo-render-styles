@@ -1,0 +1,11 @@
+nom = "Anys 50"
+nom_es = "Años 50"
+nom_en = "The 1950s"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Verd aigua, crema i ombres corall, sobre paper."
+descripcio_es = "Verde agua, crema y sombras coral, sobre papel."
+descripcio_en = "Aqua, cream and coral shadows, on paper."
+etiquetes = ["retro"]
+render_studio = "0.39.0"

@@ -1,0 +1,11 @@
+nom = "Pintura metafísica"
+nom_es = "Pintura metafísica"
+nom_en = "Metaphysical painting"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Cel verd, llum baixa i ombres llargues. Segons la vista, una gran part pot quedar a l'ombra."
+descripcio_es = "Cielo verde, luz baja y sombras largas. Según la vista, gran parte puede quedar en sombra."
+descripcio_en = "Green sky, low light and long shadows. In some views much of the picture may fall in shadow."
+etiquetes = ["avantguardes", "pintura"]
+render_studio = "0.39.0"

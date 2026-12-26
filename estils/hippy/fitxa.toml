@@ -1,0 +1,11 @@
+nom = "Hippy"
+nom_es = "Hippy"
+nom_en = "Hippy"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Taronja, groc i ombres lila, amb taques d'aquarel·la."
+descripcio_es = "Naranja, amarillo y sombras lila, con manchas de acuarela."
+descripcio_en = "Orange, yellow and purple shadows, with watercolour stains."
+etiquetes = ["retro", "aquarel·la"]
+render_studio = "0.39.0"

@@ -10,15 +10,60 @@ Estils per als renders de [Render Studio](https://github.com/moominot/ingetrazo-
 
 <table>
 <tr>
+<td width="50%" valign="top"><img src="estils/aiguada-beaux-arts/exemple.webp" alt="Aiguada Beaux-Arts"><br><b>Aiguada Beaux-Arts</b> · <a href="https://github.com/moominot">moominot</a><br>Aiguada de tons terrosos sobre paper, com una làmina acadèmica.<br><a href="../../raw/main/estils/aiguada-beaux-arts/aiguada-beaux-arts.rspreset">Baixa · Descargar · Download</a></td>
+<td width="50%" valign="top"><img src="estils/anys-50/exemple.webp" alt="Anys 50"><br><b>Anys 50</b> · <a href="https://github.com/moominot">moominot</a><br>Verd aigua, crema i ombres corall, sobre paper.<br><a href="../../raw/main/estils/anys-50/anys-50.rspreset">Baixa · Descargar · Download</a></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><img src="estils/bauhaus/exemple.webp" alt="Bauhaus"><br><b>Bauhaus</b> · <a href="https://github.com/moominot">moominot</a><br>Superfícies crues, contorn negre i ombres planes de color blau, sobre paper.<br><a href="../../raw/main/estils/bauhaus/bauhaus.rspreset">Baixa · Descargar · Download</a></td>
+<td width="50%" valign="top"><img src="estils/brutalisme/exemple.webp" alt="Brutalisme"><br><b>Brutalisme</b> · <a href="https://github.com/moominot">moominot</a><br>Gris de formigó, ombres gairebé negres i textura rugosa.<br><a href="../../raw/main/estils/brutalisme/brutalisme.rspreset">Baixa · Descargar · Download</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="estils/carbo-i-sanguina/exemple.webp" alt="Carbó i sanguina"><br><b>Carbó i sanguina</b> · <a href="https://github.com/moominot">moominot</a><br>Línies de sanguina i ombres ratllades de carbó sobre paper torrat.<br><a href="../../raw/main/estils/carbo-i-sanguina/carbo-i-sanguina.rspreset">Baixa · Descargar · Download</a></td>
+<td width="50%" valign="top"><img src="estils/cartell-de-viatges/exemple.webp" alt="Cartell de viatges"><br><b>Cartell de viatges</b> · <a href="https://github.com/moominot">moominot</a><br>Blau, ocre i ombres morades planes, sense contorns.<br><a href="../../raw/main/estils/cartell-de-viatges/cartell-de-viatges.rspreset">Baixa · Descargar · Download</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="estils/cartell-suis/exemple.webp" alt="Cartell suís"><br><b>Cartell suís</b> · <a href="https://github.com/moominot">moominot</a><br>Blanc i vermell plans, sense contorns ni textura.<br><a href="../../raw/main/estils/cartell-suis/cartell-suis.rspreset">Baixa · Descargar · Download</a></td>
 <td width="50%" valign="top"><img src="estils/cianotip/exemple.webp" alt="Cianotip"><br><b>Cianotip</b> · <a href="https://github.com/moominot">moominot</a><br>Línies blanques i ombres ratllades sobre paper blau, com un plànol antic.<br><a href="../../raw/main/estils/cianotip/cianotip.rspreset">Baixa · Descargar · Download</a></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><img src="estils/ciberpunk/exemple.webp" alt="Ciberpunk"><br><b>Ciberpunk</b> · <a href="https://github.com/moominot">moominot</a><br>Fons fosc, contorns cian i ombres magenta.<br><a href="../../raw/main/estils/ciberpunk/ciberpunk.rspreset">Baixa · Descargar · Download</a></td>
+<td width="50%" valign="top"><img src="estils/ciencia-ficcio-retro/exemple.webp" alt="Ciència-ficció retro"><br><b>Ciència-ficció retro</b> · <a href="https://github.com/moominot">moominot</a><br>Cel taronja, superfícies de color sorra i ombres blau verdós.<br><a href="../../raw/main/estils/ciencia-ficcio-retro/ciencia-ficcio-retro.rspreset">Baixa · Descargar · Download</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="estils/comic-america/exemple.webp" alt="Còmic americà"><br><b>Còmic americà</b> · <a href="https://github.com/moominot">moominot</a><br>Els colors del model amb contorn gruixut i ombres de punts.<br><a href="../../raw/main/estils/comic-america/comic-america.rspreset">Baixa · Descargar · Download</a></td>
 <td width="50%" valign="top"><img src="estils/constructivisme/exemple.webp" alt="Constructivisme"><br><b>Constructivisme</b> · <a href="https://github.com/moominot">moominot</a><br>Fons vermell, superfícies crues i ombres negres, com un cartell dels anys vint.<br><a href="../../raw/main/estils/constructivisme/constructivisme.rspreset">Baixa · Descargar · Download</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="estils/expressionisme/exemple.webp" alt="Expressionisme"><br><b>Expressionisme</b> · <a href="https://github.com/moominot">moominot</a><br>Colors forts, traç gruixut i irregular, sobre tela.<br><a href="../../raw/main/estils/expressionisme/expressionisme.rspreset">Baixa · Descargar · Download</a></td>
+<td width="50%" valign="top"><img src="estils/gravat-antic/exemple.webp" alt="Gravat antic"><br><b>Gravat antic</b> · <a href="https://github.com/moominot">moominot</a><br>Línies fines i ombres ratllades de color sèpia sobre paper vell.<br><a href="../../raw/main/estils/gravat-antic/gravat-antic.rspreset">Baixa · Descargar · Download</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="estils/hippy/exemple.webp" alt="Hippy"><br><b>Hippy</b> · <a href="https://github.com/moominot">moominot</a><br>Taronja, groc i ombres lila, amb taques d&#x27;aquarel·la.<br><a href="../../raw/main/estils/hippy/hippy.rspreset">Baixa · Descargar · Download</a></td>
 <td width="50%" valign="top"><img src="estils/linia-clara/exemple.webp" alt="Línia clara"><br><b>Línia clara</b> · <a href="https://github.com/moominot">moominot</a><br>Els colors del model, més vius, amb contorn negre i cel blau clar, com un còmic europeu.<br><a href="../../raw/main/estils/linia-clara/linia-clara.rspreset">Baixa · Descargar · Download</a></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><img src="estils/linogravat/exemple.webp" alt="Linogravat"><br><b>Linogravat</b> · <a href="https://github.com/moominot">moominot</a><br>Traç negre molt gruixut i ombres ratllades sobre paper cru.<br><a href="../../raw/main/estils/linogravat/linogravat.rspreset">Baixa · Descargar · Download</a></td>
 <td width="50%" valign="top"><img src="estils/manga/exemple.webp" alt="Manga"><br><b>Manga</b> · <a href="https://github.com/moominot">moominot</a><br>Blanc i negre, amb les ombres fetes de punts.<br><a href="../../raw/main/estils/manga/manga.rspreset">Baixa · Descargar · Download</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="estils/maqueta-de-carto/exemple.webp" alt="Maqueta de cartó"><br><b>Maqueta de cartó</b> · <a href="https://github.com/moominot">moominot</a><br>Tot de color cartó, sense contorns, com una maqueta.<br><a href="../../raw/main/estils/maqueta-de-carto/maqueta-de-carto.rspreset">Baixa · Descargar · Download</a></td>
+<td width="50%" valign="top"><img src="estils/memphis/exemple.webp" alt="Memphis"><br><b>Memphis</b> · <a href="https://github.com/moominot">moominot</a><br>Rosa i verd aigua, amb contorn negre i ombres de trama creuada.<br><a href="../../raw/main/estils/memphis/memphis.rspreset">Baixa · Descargar · Download</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="estils/noir/exemple.webp" alt="Noir"><br><b>Noir</b> · <a href="https://github.com/moominot">moominot</a><br>Només blanc i negre, amb ombres del tot negres.<br><a href="../../raw/main/estils/noir/noir.rspreset">Baixa · Descargar · Download</a></td>
+<td width="50%" valign="top"><img src="estils/pintura-metafisica/exemple.webp" alt="Pintura metafísica"><br><b>Pintura metafísica</b> · <a href="https://github.com/moominot">moominot</a><br>Cel verd, llum baixa i ombres llargues. Segons la vista, una gran part pot quedar a l&#x27;ombra.<br><a href="../../raw/main/estils/pintura-metafisica/pintura-metafisica.rspreset">Baixa · Descargar · Download</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="estils/pissarra/exemple.webp" alt="Pissarra"><br><b>Pissarra</b> · <a href="https://github.com/moominot">moominot</a><br>Línies i ombres ratllades de guix sobre una pissarra verda.<br><a href="../../raw/main/estils/pissarra/pissarra.rspreset">Baixa · Descargar · Download</a></td>
+<td width="50%" valign="top"><img src="estils/planol-tecnic/exemple.webp" alt="Plànol tècnic"><br><b>Plànol tècnic</b> · <a href="https://github.com/moominot">moominot</a><br>Línia fina i ombres ratllades de color gris sobre blanc. No hi afegeix cotes.<br><a href="../../raw/main/estils/planol-tecnic/planol-tecnic.rspreset">Baixa · Descargar · Download</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="estils/pop-art/exemple.webp" alt="Pop art"><br><b>Pop art</b> · <a href="https://github.com/moominot">moominot</a><br>Rosa, groc i ombres blaves, plans i molt vius.<br><a href="../../raw/main/estils/pop-art/pop-art.rspreset">Baixa · Descargar · Download</a></td>
+<td width="50%" valign="top"><img src="estils/retolador-d-arquitecte/exemple.webp" alt="Retolador d&#x27;arquitecte"><br><b>Retolador d&#x27;arquitecte</b> · <a href="https://github.com/moominot">moominot</a><br>Els colors del model, suaus, amb traç de retolador sobre blanc.<br><a href="../../raw/main/estils/retolador-d-arquitecte/retolador-d-arquitecte.rspreset">Baixa · Descargar · Download</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="estils/stencil/exemple.webp" alt="Stencil"><br><b>Stencil</b> · <a href="https://github.com/moominot">moominot</a><br>Ombres negres retallades sobre una paret rugosa, sense contorns.<br><a href="../../raw/main/estils/stencil/stencil.rspreset">Baixa · Descargar · Download</a></td>
+<td width="50%" valign="top"><img src="estils/tinta-i-trama/exemple.webp" alt="Tinta i trama"><br><b>Tinta i trama</b> · <a href="https://github.com/moominot">moominot</a><br>Tinta negra sobre paper, amb ombres de trama creuada.<br><a href="../../raw/main/estils/tinta-i-trama/tinta-i-trama.rspreset">Baixa · Descargar · Download</a></td>
 </tr>
 </table>
 

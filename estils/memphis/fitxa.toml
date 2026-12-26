@@ -1,0 +1,11 @@
+nom = "Memphis"
+nom_es = "Memphis"
+nom_en = "Memphis"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Rosa i verd aigua, amb contorn negre i ombres de trama creuada."
+descripcio_es = "Rosa y verde agua, con contorno negro y sombras de trama cruzada."
+descripcio_en = "Pink and aqua, with black outlines and cross-hatched shadows."
+etiquetes = ["retro", "contorns"]
+render_studio = "0.39.0"

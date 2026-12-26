@@ -1,0 +1,11 @@
+nom = "Pop art"
+nom_es = "Pop art"
+nom_en = "Pop art"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Rosa, groc i ombres blaves, plans i molt vius."
+descripcio_es = "Rosa, amarillo y sombras azules, planos y muy vivos."
+descripcio_en = "Pink, yellow and blue shadows, flat and very bright."
+etiquetes = ["cartell", "contorns"]
+render_studio = "0.39.0"

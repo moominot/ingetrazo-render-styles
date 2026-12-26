@@ -1,0 +1,11 @@
+nom = "Cartell suís"
+nom_es = "Cartel suizo"
+nom_en = "Swiss poster"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Blanc i vermell plans, sense contorns ni textura."
+descripcio_es = "Blanco y rojo planos, sin contornos ni textura."
+descripcio_en = "Flat white and red, with no outlines or texture."
+etiquetes = ["cartell"]
+render_studio = "0.39.0"

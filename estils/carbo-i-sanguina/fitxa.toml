@@ -1,0 +1,11 @@
+nom = "Carbó i sanguina"
+nom_es = "Carbón y sanguina"
+nom_en = "Charcoal and sanguine"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Línies de sanguina i ombres ratllades de carbó sobre paper torrat."
+descripcio_es = "Líneas de sanguina y sombras rayadas de carbón sobre papel tostado."
+descripcio_en = "Sanguine lines and hatched charcoal shadows on tan paper."
+etiquetes = ["dibuix", "contorns"]
+render_studio = "0.39.0"

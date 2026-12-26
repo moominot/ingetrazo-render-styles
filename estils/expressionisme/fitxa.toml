@@ -1,0 +1,11 @@
+nom = "Expressionisme"
+nom_es = "Expresionismo"
+nom_en = "Expressionism"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Colors forts, traç gruixut i irregular, sobre tela."
+descripcio_es = "Colores fuertes, trazo grueso e irregular, sobre lienzo."
+descripcio_en = "Strong colours and thick, uneven strokes, on canvas."
+etiquetes = ["avantguardes", "pintura"]
+render_studio = "0.39.0"

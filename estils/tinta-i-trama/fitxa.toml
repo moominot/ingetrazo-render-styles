@@ -1,0 +1,11 @@
+nom = "Tinta i trama"
+nom_es = "Tinta y trama"
+nom_en = "Ink and hatching"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Tinta negra sobre paper, amb ombres de trama creuada."
+descripcio_es = "Tinta negra sobre papel, con sombras de trama cruzada."
+descripcio_en = "Black ink on paper, with cross-hatched shadows."
+etiquetes = ["dibuix", "contorns"]
+render_studio = "0.39.0"

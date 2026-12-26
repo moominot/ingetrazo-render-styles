@@ -1,0 +1,11 @@
+nom = "Cartell de viatges"
+nom_es = "Cartel de viajes"
+nom_en = "Travel poster"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Blau, ocre i ombres morades planes, sense contorns."
+descripcio_es = "Azul, ocre y sombras moradas planas, sin contornos."
+descripcio_en = "Blue, ochre and flat purple shadows, with no outlines."
+etiquetes = ["cartell"]
+render_studio = "0.39.0"

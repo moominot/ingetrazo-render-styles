@@ -1,0 +1,11 @@
+nom = "Aiguada Beaux-Arts"
+nom_es = "Aguada Beaux-Arts"
+nom_en = "Beaux-Arts wash"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Aiguada de tons terrosos sobre paper, com una làmina acadèmica."
+descripcio_es = "Aguada de tonos terrosos sobre papel, como una lámina académica."
+descripcio_en = "Earth-coloured wash on paper, like an academic plate."
+etiquetes = ["aquarel·la", "dibuix"]
+render_studio = "0.39.0"

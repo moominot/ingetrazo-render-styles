@@ -1,0 +1,11 @@
+nom = "Noir"
+nom_es = "Noir"
+nom_en = "Noir"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Només blanc i negre, amb ombres del tot negres."
+descripcio_es = "Solo blanco y negro, con sombras totalmente negras."
+descripcio_en = "Black and white only, with solid black shadows."
+etiquetes = ["blanc i negre"]
+render_studio = "0.39.0"

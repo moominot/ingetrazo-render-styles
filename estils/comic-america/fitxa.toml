@@ -1,0 +1,11 @@
+nom = "Còmic americà"
+nom_es = "Cómic americano"
+nom_en = "American comic"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Els colors del model amb contorn gruixut i ombres de punts."
+descripcio_es = "Los colores del modelo con contorno grueso y sombras de puntos."
+descripcio_en = "The model's own colours with thick outlines and dotted shadows."
+etiquetes = ["còmic", "contorns", "colors del model"]
+render_studio = "0.39.0"

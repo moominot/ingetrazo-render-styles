@@ -1,0 +1,11 @@
+nom = "Stencil"
+nom_es = "Stencil"
+nom_en = "Stencil"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Ombres negres retallades sobre una paret rugosa, sense contorns."
+descripcio_es = "Sombras negras recortadas sobre una pared rugosa, sin contornos."
+descripcio_en = "Black cut-out shadows on a rough wall, with no outlines."
+etiquetes = ["cartell", "blanc i negre"]
+render_studio = "0.39.0"

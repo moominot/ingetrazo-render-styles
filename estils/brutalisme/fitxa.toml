@@ -1,0 +1,11 @@
+nom = "Brutalisme"
+nom_es = "Brutalismo"
+nom_en = "Brutalism"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Gris de formigó, ombres gairebé negres i textura rugosa."
+descripcio_es = "Gris de hormigón, sombras casi negras y textura rugosa."
+descripcio_en = "Concrete grey, nearly black shadows and a rough texture."
+etiquetes = ["gris"]
+render_studio = "0.39.0"

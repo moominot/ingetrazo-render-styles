@@ -1,0 +1,11 @@
+nom = "Ciència-ficció retro"
+nom_es = "Ciencia ficción retro"
+nom_en = "Retro science fiction"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Cel taronja, superfícies de color sorra i ombres blau verdós."
+descripcio_es = "Cielo naranja, superficies color arena y sombras azul verdoso."
+descripcio_en = "Orange sky, sand-coloured surfaces and teal shadows."
+etiquetes = ["ficció", "retro"]
+render_studio = "0.39.0"

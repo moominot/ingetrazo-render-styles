@@ -1,0 +1,11 @@
+nom = "Linogravat"
+nom_es = "Linograbado"
+nom_en = "Linocut"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Traç negre molt gruixut i ombres ratllades sobre paper cru."
+descripcio_es = "Trazo negro muy grueso y sombras rayadas sobre papel crudo."
+descripcio_en = "Very thick black strokes and hatched shadows on off-white paper."
+etiquetes = ["gravat", "contorns"]
+render_studio = "0.39.0"

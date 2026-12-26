@@ -1,0 +1,11 @@
+nom = "Plànol tècnic"
+nom_es = "Plano técnico"
+nom_en = "Technical drawing"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Línia fina i ombres ratllades de color gris sobre blanc. No hi afegeix cotes."
+descripcio_es = "Línea fina y sombras rayadas en gris sobre blanco. No añade cotas."
+descripcio_en = "Fine lines and grey hatched shadows on white. It adds no dimensions."
+etiquetes = ["dibuix", "plànol"]
+render_studio = "0.39.0"

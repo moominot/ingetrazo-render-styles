@@ -1,0 +1,11 @@
+nom = "Pissarra"
+nom_es = "Pizarra"
+nom_en = "Blackboard"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Línies i ombres ratllades de guix sobre una pissarra verda."
+descripcio_es = "Líneas y sombras rayadas de tiza sobre una pizarra verde."
+descripcio_en = "Chalk lines and hatched shadows on a green board."
+etiquetes = ["dibuix", "contorns"]
+render_studio = "0.39.0"

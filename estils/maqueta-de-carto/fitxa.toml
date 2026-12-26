@@ -1,0 +1,11 @@
+nom = "Maqueta de cartó"
+nom_es = "Maqueta de cartón"
+nom_en = "Cardboard model"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Tot de color cartó, sense contorns, com una maqueta."
+descripcio_es = "Todo de color cartón, sin contornos, como una maqueta."
+descripcio_en = "Everything in cardboard brown, with no outlines, like a model."
+etiquetes = ["maqueta"]
+render_studio = "0.39.0"

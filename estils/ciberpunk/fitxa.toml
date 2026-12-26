@@ -1,0 +1,11 @@
+nom = "Ciberpunk"
+nom_es = "Ciberpunk"
+nom_en = "Cyberpunk"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Fons fosc, contorns cian i ombres magenta."
+descripcio_es = "Fondo oscuro, contornos cian y sombras magenta."
+descripcio_en = "Dark background, cyan outlines and magenta shadows."
+etiquetes = ["ficció", "contorns"]
+render_studio = "0.39.0"

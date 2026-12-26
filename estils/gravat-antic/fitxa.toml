@@ -1,0 +1,11 @@
+nom = "Gravat antic"
+nom_es = "Grabado antiguo"
+nom_en = "Old engraving"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = "https://github.com/moominot"
+descripcio = "Línies fines i ombres ratllades de color sèpia sobre paper vell."
+descripcio_es = "Líneas finas y sombras rayadas en sepia sobre papel viejo."
+descripcio_en = "Fine lines and hatched sepia shadows on old paper."
+etiquetes = ["gravat", "dibuix"]
+render_studio = "0.39.0"
