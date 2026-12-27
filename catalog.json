@@ -102,6 +102,22 @@
    "image": "estils/anys-50/exemple.webp"
   },
   {
+   "id": "art-deco",
+   "name": "Art déco",
+   "names": {},
+   "category": "dibuix",
+   "author": "moominot",
+   "author_url": "",
+   "description": "Estic amb fons fosc i liniea grogues",
+   "descriptions": {},
+   "tags": [],
+   "render_studio": "0.39.0",
+   "file": "estils/art-deco/art-deco.rspreset",
+   "sha256": "2f511564edc5e5f02f9caf3a549ce36b7016e80860f0c0a84a7d93f5ecfb5f5f",
+   "size": 32530,
+   "image": "estils/art-deco/exemple.webp"
+  },
+  {
    "id": "autocrom-1907",
    "name": "Autocrom · 1907",
    "names": {

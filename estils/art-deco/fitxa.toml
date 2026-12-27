@@ -1,0 +1,7 @@
+nom = "Art déco"
+categoria = "dibuix"
+autor = "moominot"
+autor_url = ""
+descripcio = "Estic amb fons fosc i liniea grogues"
+etiquetes = []
+render_studio = "0.39.0"
